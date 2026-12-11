@@ -1,0 +1,10 @@
+pandas
+openpyxl
+numpy
+sentence-transformers
+faiss-cpu
+scikit-learn
+nltk
+google-generativeai
+python-dotenv
+jupyter
