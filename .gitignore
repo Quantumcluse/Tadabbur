@@ -1,0 +1,17 @@
+# Keys: never commit these
+.env
+.streamlit/secrets.toml
+
+# Generated
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.npy
+*.pkl
+glove.*.txt
+
+# Environments
+.venv/
+venv/

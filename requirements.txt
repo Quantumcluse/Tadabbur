@@ -4,7 +4,9 @@ numpy
 sentence-transformers
 faiss-cpu
 scikit-learn
+streamlit
+google-genai
+
+# Only for the notebooks
 nltk
-google-generativeai
 python-dotenv
-jupyter
